@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Identity/">
+    <Project Path="src/UserIdentity/UserIdentity.csproj" Id="8fa3b312-02fb-456e-a0c8-aabf3772a912" />
+  </Folder>
+  <Folder Name="/src/Marketplace/">
+    <Project Path="src/Marketplace/Marketplace.csproj" Id="2c6f8fe8-a70b-42d8-a670-bf95f285cbfa" />
+  </Folder>
+  <Project Path="src/VAIM/VAIM.csproj" />
+</Solution>
